@@ -1,3 +1,4 @@
+// ququ-relay Cloudflare Workers deployment
 {
   "name": "ququ-relay",
   "main": "worker.js",
